@@ -15,3 +15,5 @@ The command's result will be displayed.
 4. If you don't use it directly on the server, you'll need to use SSH tunneling.
 
 `ssh -f -N acmserver -L 5000:acmserver:5000`
+
+_**Attention**_: If you don't need it anymore, you can cancel the server by using the shortcut Ctrl + C.
